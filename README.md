@@ -1,5 +1,7 @@
 # 国内充值 ChatGPT 需要提供账号密码吗？Plus / Pro / Codex 安全开通教程
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 国内用户充值 ChatGPT Plus、Pro 或 Codex 时，除了支付问题，最容易担心的就是：
 
 **开通会员到底要不要把 ChatGPT 账号密码交给别人？**
@@ -10,7 +12,7 @@
 
 国内 ChatGPT 自助开通可以参考：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -57,7 +59,7 @@ ChatGPT 能正常登录
 
 入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 进入后根据自己的需求选择对应方案。
 
@@ -97,7 +99,7 @@ ChatGPT 能正常登录
 
 当前可选方案：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 具体套餐以页面实时展示为准。
 
@@ -126,7 +128,7 @@ ChatGPT 能正常登录
 打开：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 ### 第二步：选择套餐
@@ -259,7 +261,7 @@ Codex
 
 可以查看国内第三方自助开通方式：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ### 普通用户应该选什么？
 
@@ -295,6 +297,6 @@ Codex
 
 国内 ChatGPT Plus、Pro、Codex 自助开通入口：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 > 爱续费为第三方服务平台，并非 OpenAI 官方网站。具体套餐、支付方式、处理时间和售后规则，请以网站实时页面说明为准。
